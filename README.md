@@ -5,9 +5,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light dark" />
-  <title>PhantomLink — Préparez, verrouillez et partagez vos fichiers sans cloud</title>
+  <title>Phantom Link — Préparez, verrouillez et partagez vos fichiers sans cloud</title>
   <meta name="description"
-    content="PhantomLink (Android) : nettoyez vos photos, vidéos (MP4/MOV) et PDF (GPS, EXIF, auteur), masquez et filigranez vos pièces sensibles, stockez-les dans un coffre hors-ligne et transférez-les en direct sans compte ni cloud. Réception sur tout navigateur." />
+    content="Phantom Link (Android) : nettoyez vos photos, vidéos (MP4/MOV) et PDF (GPS, EXIF, auteur), masquez et filigranez vos pièces sensibles, stockez-les dans un coffre hors-ligne et transférez-les en direct sans compte ni cloud. Réception sur tout navigateur." />
   <style>
     @layer reset, base, components, utilities;
 
@@ -1330,11 +1330,11 @@
 
       .table-plans {
         --p-col2: "Gratuit (0 €)";
-        --p-col3: "PhantomLink Pro";
+        --p-col3: "Phantom Link Pro";
       }
 
       .table-compare {
-        --c-col2: "PhantomLink";
+        --c-col2: "Phantom Link";
         --c-col3: "Messagerie E2EE";
         --c-col4: "Messagerie classique";
         --c-col5: "Transferts cloud";
@@ -1662,7 +1662,7 @@
             <path d="M9 12l2 2 4-4" />
           </svg>
         </span>
-        <span>PhantomLink</span>
+        <span>Phantom Link</span>
         <span class="brand-sub">Android · Zéro Cloud</span>
       </a>
 
@@ -1818,7 +1818,7 @@
                 </div>
 
                 <p class="demo-caption" id="demo-caption">
-                  Nettoyé localement sur Android, prêt pour PhantomLink, votre messagerie, votre e-mail ou un site
+                  Nettoyé localement sur Android, prêt pour Phantom Link, votre messagerie, votre e-mail ou un site
                   d'annonces.
                 </p>
               </aside>
@@ -2052,7 +2052,7 @@
                   <div class="more-box-body">
                     <ol class="scenario-steps">
                       <li><span class="step-num">1</span><span>Importez CNI et justificatifs dans le Sas
-                          PhantomLink.</span></li>
+                          Phantom Link.</span></li>
                       <li><span class="step-num">2</span><span>Masquez au doigt, filigranez et aplatissez le PDF.</span>
                       </li>
                       <li><span class="step-num">3</span><span>Envoyez par lien avec PIN 4 chiffres (ou directement par
@@ -2070,7 +2070,7 @@
                       étapes</span><span class="label-open">Masquer</span></summary>
                   <div class="more-box-body">
                     <ol class="scenario-steps">
-                      <li><span class="step-num">1</span><span>Ouvrez la photo de l'objet dans PhantomLink.</span></li>
+                      <li><span class="step-num">1</span><span>Ouvrez la photo de l'objet dans Phantom Link.</span></li>
                       <li><span class="step-num">2</span><span>GPS et métadonnées disparaissent ; floutez une plaque ou
                           un reflet si besoin.</span></li>
                       <li><span class="step-num">3</span><span>Piochez l'image propre depuis votre appli de petites
@@ -2089,7 +2089,7 @@
                       étapes</span><span class="label-open">Masquer</span></summary>
                   <div class="more-box-body">
                     <ol class="scenario-steps">
-                      <li><span class="step-num">1</span><span>Partagez vos fichiers vers PhantomLink depuis votre
+                      <li><span class="step-num">1</span><span>Partagez vos fichiers vers Phantom Link depuis votre
                           galerie.</span></li>
                       <li><span class="step-num">2</span><span>Choisissez Wi-Fi local (500 Mo gratuit), Wi-Fi autonome
                           ou Internet P2P (Pro).</span></li>
@@ -2141,7 +2141,7 @@
               </article>
 
               <article class="plan-card plan-card-pro">
-                <h3><span>PhantomLink Pro</span><span class="chip">Via Google Play</span></h3>
+                <h3><span>Phantom Link Pro</span><span class="chip">Via Google Play</span></h3>
                 <ul class="plan-highlights">
                   <li>Sas Photos, PDF, Vidéos (<code>MP4</code>/<code>MOV</code>) &amp; filigrane libre illimités</li>
                   <li>Transferts Internet P2P jusqu'à 100 Go*</li>
@@ -2157,20 +2157,20 @@
               <div class="more-box-body">
                 <div class="table-wrap" tabindex="0" role="region" aria-labelledby="caption-plans">
                   <table class="data-table table-plans">
-                    <caption id="caption-plans">Comparatif détaillé entre PhantomLink Gratuit et PhantomLink Pro
+                    <caption id="caption-plans">Comparatif détaillé entre Phantom Link Gratuit et Phantom Link Pro
                     </caption>
                     <thead>
                       <tr>
                         <th scope="col">Usage</th>
                         <th scope="col">Gratuit (0 €)</th>
-                        <th scope="col">PhantomLink Pro</th>
+                        <th scope="col">Phantom Link Pro</th>
                       </tr>
                     </thead>
                     <tbody>
                       <tr>
                         <th scope="row">Sas de nettoyage (Photos, PDF &amp; Vidéos), masquage &amp; filigrane</th>
                         <td>Audit Avant/Après <strong>illimité</strong> · <strong>3 photos/PDF par jour</strong> +
-                          <strong>1 purge vidéo (MP4/MOV) par mois</strong> (filigrane signé PhantomLink) + disque
+                          <strong>1 purge vidéo (MP4/MOV) par mois</strong> (filigrane signé Phantom Link) + disque
                           virtuel 24 h
                         </td>
                         <td><span class="tag-yes">Illimité</span> · Purges vidéo sans ré-encodage · Filigrane 100 %
@@ -2257,7 +2257,7 @@
                     <thead>
                       <tr>
                         <th scope="col">Besoin au quotidien</th>
-                        <th scope="col">PhantomLink</th>
+                        <th scope="col">Phantom Link</th>
                         <th scope="col">Messagerie E2EE</th>
                         <th scope="col">Messagerie classique</th>
                         <th scope="col">Transferts cloud</th>
@@ -2427,15 +2427,15 @@
           <div class="legal-header">
             <h1>Politique de Confidentialité &amp; Mentions Légales</h1>
             <p class="legal-meta">
-              Application : <strong>PhantomLink</strong> · Éditeur : Jean Virassa (DK Studio)<br />
-              Contact : <a href="mailto:contact@dkstudio.dev">contact@dkstudio.dev</a> · Dernière mise à jour : 15
-              novembre 2026
+              Application : <strong>Phantom Link</strong> · Éditeur : Jean Virassa (DK Studio)<br />
+              Contact : <a href="mailto:contact@dkstudio.dev">contact@dkstudio.dev</a> · Dernière mise à jour : 13
+              décembre 2026
             </p>
           </div>
 
           <div class="legal-card">
             <strong>Synthèse en langage clair.</strong>
-            PhantomLink est un outil logiciel technique décentralisé combinant le partage pair-à-pair (P2P direct), des
+            Phantom Link est un outil logiciel technique décentralisé combinant le partage pair-à-pair (P2P direct), des
             coffres locaux chiffrés et un Sas de protection de la vie privée (purification des métadonnées, masquage et
             filigrane sans cloud).
             <strong>Aucun fichier, document, secret, message ou flux audio ne transite par, ni n'est hébergé sur un
@@ -2446,7 +2446,7 @@
 
           <div class="legal-body">
             <h2>1. Statut Juridique d'Éditeur Logiciel (Pure Tool Provider)</h2>
-            <p>L'application PhantomLink est fournie en tant qu'outil logiciel technique neutre et décentralisé
+            <p>L'application Phantom Link est fournie en tant qu'outil logiciel technique neutre et décentralisé
               (disponible sur Android, avec réception compatible navigateur web).</p>
             <ul>
               <li><strong>Absence totale d'hébergement :</strong> L'éditeur n'exploite aucun serveur d'hébergement, de
@@ -2477,7 +2477,7 @@
 
             <div class="legal-warning">
               <strong>Transparence sur l'absence d'audit de sécurité indépendant certifié :</strong><br />
-              Le logiciel mobile PhantomLink <strong>n'a pas fait l'objet d'un audit de sécurité payant ni d'une
+              Le logiciel mobile Phantom Link <strong>n'a pas fait l'objet d'un audit de sécurité payant ni d'une
                 certification formelle par un organisme d'État (type ANSSI) ou un cabinet d'audit spécialisé (type
                 Quarkslab, Cure53, Synacktiv)</strong>. Les garanties énoncées reposent sur la conception interne de
               l'éditeur, l'application de primitives cryptographiques reconnues (AES-256-GCM, WebRTC DTLS) et les
@@ -2577,7 +2577,8 @@
               <li><strong>Conférence vocale Push-To-Talk (PTT) :</strong> Flux audio direct chiffré de bout en bout
                 (DTLS-SRTP) en mode talkie-walkie.</li>
               <li><strong>Coffres PhantomLock &amp; sauvegardes portables <code>.plbak</code> :</strong> Stockage local
-                chiffré au repos (AES-256-GCM, PBKDF2 120 000 itérations) sous protection exclusive du PIN / mot de
+                chiffré au repos (AES-256-GCM, PBKDF2 120 000 itérations locales, 600 000 itérations OWASP pour les
+                sauvegardes <code>.plbak</code>) sous protection exclusive du PIN / mot de
                 passe de l'utilisateur, avec synergie bidirectionnelle de scellement et d'anonymisation dans le Sas et
                 export portable chiffré.</li>
               <li><strong>Contacts Favoris (Phantom Wake) :</strong> Réveil push sécurisé entre terminaux appairés via
@@ -2608,6 +2609,14 @@
               </li>
               <li><strong>Accès réseau / Wi-Fi :</strong> Établissement du serveur local éphémère ou du point d'accès
                 SoftAP.</li>
+              <li><strong>Localisation (Android ≤ 12 uniquement, <code>maxSdkVersion="32"</code>) :</strong> Exigée par
+                Android sur les versions antérieures à Android 13 pour découvrir et gérer les connexions Wi-Fi / SoftAP.
+                Dès Android 13+, remplacée par <code>NEARBY_WIFI_DEVICES</code> avec le drapeau
+                <code>neverForLocation</code> (aucune géolocalisation).</li>
+              <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>) :</strong> Réception des alertes de réveil
+                chiffrées Phantom Wake.</li>
+              <li><strong>Biométrie / Empreinte (<code>USE_BIOMETRIC</code>) :</strong> Déverrouillage local optionnel
+                des coffres PhantomLock via le matériel de l'appareil.</li>
               <li><strong>Stockage / Fichiers :</strong> Sélection des fichiers à traiter ou émettre, ou enregistrement
                 des fichiers reçus sur le terminal.</li>
             </ul>
@@ -2629,7 +2638,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <strong>PhantomLink</strong> · DK Studio — Application Android sans cloud, sans compte et sans
+        <strong>Phantom Link</strong> · DK Studio — Application Android sans cloud, sans compte et sans
         traceur publicitaire.
       </div>
       <div class="footer-links">
@@ -2788,7 +2797,7 @@
           });
           demoWatermark.hidden = false;
           demoCaption.textContent =
-            "Tout est préparé directement dans votre téléphone Android. Vous pouvez ensuite envoyer le fichier par PhantomLink, ou via une messagerie, un e-mail ou un site d'annonces sans fuite cachée.";
+            "Tout est préparé directement dans votre téléphone Android. Vous pouvez ensuite envoyer le fichier par Phantom Link, ou via une messagerie, un e-mail ou un site d'annonces sans fuite cachée.";
         } else {
           demoFilename.textContent = "IMG_20261110_CNI_Salon.jpg";
           demoBadge.textContent = "Traces exposées";
